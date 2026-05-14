@@ -1,0 +1,6 @@
+torch>=2.0
+onnx>=1.14
+onnxruntime>=1.14
+numpy>=1.24
+opencv-python>=4.8
+onnxconverter-common>=1.14  # optional: Float16 quantization utilities
